@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RemoteSiteSetting xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Pharos.ai login URL for connected org Master69Source - production (00DWs00000Pl55t)</description>
+    <disableProtocolSecurity>false</disableProtocolSecurity>
+    <isActive>true</isActive>
+    <url>https://master69source.my.salesforce.com</url>
+</RemoteSiteSetting>
